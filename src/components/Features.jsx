@@ -21,32 +21,32 @@ const Features = () => {
   // Naye SVG Icons ke saath aapka data
   const featuresData = [
     { 
-      icon: <ShieldCheck size={22} color="#06b6d4" />, 
+      icon: <ShieldCheck size={22} color="#B85C36" />, 
       title: "100% Privacy by Design", 
       desc: "Raw video never leaves your facility. Video frames are processed in-memory at the edge and permanently deleted. Fully compliant with India's DPDP Act 2023." 
     },
     { 
-      icon: <Banknote size={22} color="#10b981" />, 
+      icon: <Banknote size={22} color="#117A55" />, 
       title: "90% Cost Reduction", 
       desc: "By eliminating massive cloud uploads, continuous video storage, and cloud GPU processing, FedVision cuts 5-year Total Cost of Ownership by 90%." 
     },
     { 
-      icon: <Radio size={22} color="#2563eb" />, 
+      icon: <Radio size={22} color="#2F5FA3" />, 
       title: "5G Edge Optimization", 
       desc: "Designed to exploit high-speed, private 5G network slices. Exchanging lightweight weights (~10MB) preserves precious network bandwidth." 
     },
     { 
-      icon: <Power size={22} color="#ef4444" />, 
+      icon: <Power size={22} color="#D64545" />, 
       title: "Wake-on-Motion (Smart Sleep)", 
       desc: "Edge devices enter low-power deep sleep (<50mW) when idle. Detection wakes up instantly in VRAM upon motion trigger, extending battery life by 18x on wireless edge cameras." 
     },
     { 
-      icon: <BrainCircuit size={22} color="#f59e0b" />, 
+      icon: <BrainCircuit size={22} color="#D97B52" />, 
       title: "Continual Lifelong Learning", 
       desc: "Our custom strategy ensures model updates are saved persistently. The system gets smarter daily without requiring manual dataset annotations." 
     },
     { 
-      icon: <PlugZap size={22} color="#06b6d4" />, 
+      icon: <PlugZap size={22} color="#B85C36" />, 
       title: "Legacy Retrofitting", 
       desc: "No need to replace expensive analog or standard IP cameras. Our Edge Gateway box plugs directly into your existing NVR switches to upgrade them." 
     }

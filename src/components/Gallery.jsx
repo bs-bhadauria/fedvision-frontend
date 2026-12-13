@@ -18,7 +18,7 @@ const Gallery = () => {
   const duplicatedImages = [...images, ...images];
 
   return (
-    <section id="gallery" className="section" style={{ backgroundColor: '#090e1a', overflow: 'hidden' }}>
+    <section id="gallery" className="section" style={{ backgroundColor: '#F4F3FC', overflow: 'hidden' }}>
       
       {/* Premium Infinite Scroll CSS */}
       <style>
@@ -51,7 +51,7 @@ const Gallery = () => {
             height: 250px;
             object-fit: cover;
             border-radius: 12px;
-            border: 1px solid #1e293b;
+            border: 1px solid #C9D4EC;
             filter: grayscale(70%) opacity(0.8);
             transition: all 0.4s ease;
             cursor: pointer;
@@ -60,7 +60,7 @@ const Gallery = () => {
           .gallery-img:hover {
             filter: grayscale(0%) opacity(1);
             transform: scale(1.05);
-            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+            box-shadow: 0 10px 30px rgba(141, 185, 240, 0.2);
             z-index: 10;
           }
 
@@ -88,11 +88,11 @@ const Gallery = () => {
           <h2 className="section-title">Inside the 5G USECASE LAB, CUH</h2>
           
           {/* NEW HIGHLIGHTED SPONSOR LINE */}
-          <p className="sponsor-highlight" style={{ fontSize: '1.4rem', color: '#06b6d4', fontWeight: 'bold', marginTop: '10px' }}>
+          <p className="sponsor-highlight" style={{ fontSize: '1.4rem', color: '#B85C36', fontWeight: 'bold', marginTop: '10px' }}>
             Sponsored by DoT, Government of India
           </p>
 
-          <p style={{ color: '#94a3b8', marginTop: '15px', maxWidth: '600px', margin: '15px auto 0' }}>
+          <p style={{ color: '#55627E', marginTop: '15px', maxWidth: '600px', margin: '15px auto 0' }}>
             A glimpse into our real-world deployment, testing our edge gateways, configuring network switches, and stress-testing models on active hardware.
           </p>
         </div>

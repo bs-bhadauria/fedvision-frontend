@@ -16,8 +16,8 @@ const Hero = () => {
   };
 
   return (
-    <section className="hero-section" style={{ backgroundColor: '#0B0F19', position: 'relative' }}>
-      <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[80%] bg-[radial-gradient(circle,rgba(0,242,254,0.1)_0%,transparent_70%)] pointer-events-none"></div>
+    <section className="hero-section" style={{ background: 'linear-gradient(135deg, #E9E8F8 0%, #DCE9FB 55%, #FBE3D7 100%)', position: 'relative' }}>
+      <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[80%] bg-[radial-gradient(circle,rgba(245, 182, 158,0.1)_0%,transparent_70%)] pointer-events-none"></div>
       
       <div className="container hero-container">
         <motion.div 
@@ -73,7 +73,7 @@ const Hero = () => {
                     </div>
                     <div className="mockup-card">
                         <div className="m-lbl">Bandwidth Saved</div>
-                        <div className="m-val" style={{ color: '#10b981' }}>99.96%</div>
+                        <div className="m-val" style={{ color: '#117A55' }}>99.96%</div>
                     </div>
                     <div className="mockup-card">
                         <div className="m-lbl">Global mAP</div>
@@ -100,7 +100,7 @@ const Hero = () => {
                         </div>
                         <div className="chart-bar-col">
                             <div className="chart-bar active" style={{ height: '95%' }}><span>94.75%</span></div>
-                            <div className="bar-lbl" style={{ color: '#2563eb', fontWeight: 700 }}>R3</div>
+                            <div className="bar-lbl" style={{ color: '#2F5FA3', fontWeight: 700 }}>R3</div>
                         </div>
                     </div>
                 </div>

@@ -16,14 +16,14 @@ const Demonstration = () => {
             {/* Video 1: Working Demonstration */}
             <motion.div 
               className="card" 
-              style={{ padding: '0', overflow: 'hidden', backgroundColor: '#090e1a' }}
+              style={{ padding: '0', overflow: 'hidden', backgroundColor: '#F4F3FC' }}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
             >
               <div style={{ padding: '20px', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <PlayCircle color="#06b6d4" size={24} /> 
+                <PlayCircle color="#B85C36" size={24} /> 
                 <h3 style={{ fontSize: '18px', margin: 0 }}>Working Demonstration</h3>
               </div>
               <div style={{ width: '100%', backgroundColor: '#000', aspectRatio: '16/9' }}>
@@ -42,14 +42,14 @@ const Demonstration = () => {
             {/* Video 2: End-to-End Inferencing */}
             <motion.div 
               className="card" 
-              style={{ padding: '0', overflow: 'hidden', backgroundColor: '#090e1a' }}
+              style={{ padding: '0', overflow: 'hidden', backgroundColor: '#F4F3FC' }}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <div style={{ padding: '20px', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <PlayCircle color="#3b82f6" size={24} /> 
+                <PlayCircle color="#2F5FA3" size={24} /> 
                 <h3 style={{ fontSize: '18px', margin: 0 }}>End-To-End Inferencing</h3>
               </div>
               <div style={{ width: '100%', backgroundColor: '#000', aspectRatio: '16/9' }}>
