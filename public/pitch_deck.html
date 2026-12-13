@@ -14,8 +14,8 @@
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            color: #1e293b;
-            background: #f8fafc;
+            color: #33415E;
+            background: #E9E8F8;
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
         }
@@ -32,7 +32,7 @@
             position: relative;
             background: #ffffff;
             overflow: hidden;
-            border-bottom: 1px solid #e2e8f0;
+            border-bottom: 1px solid #D8DFF2;
         }
 
         .slide:last-child {
@@ -48,7 +48,7 @@
             left: 0;
             right: 0;
             height: 6px;
-            background: linear-gradient(90deg, #0f172a, #2563eb, #3b82f6, #06b6d4, #10b981);
+            background: linear-gradient(90deg, #1E2A44, #2F5FA3, #5B8BD4, #F5B69E, #117A55);
         }
 
         /* Slide header */
@@ -68,14 +68,14 @@
             font-family: 'Outfit', sans-serif;
             font-size: 32px;
             font-weight: 800;
-            color: #0f172a;
+            color: #1E2A44;
             line-height: 1.2;
             letter-spacing: -0.5px;
         }
 
         .slide-sub {
             font-size: 14px;
-            color: #2563eb;
+            color: #2F5FA3;
             font-weight: 600;
             margin-top: 2px;
             text-transform: uppercase;
@@ -86,8 +86,8 @@
             font-family: 'Outfit', sans-serif;
             font-size: 13px;
             font-weight: 700;
-            color: #64748b;
-            background: #f1f5f9;
+            color: #5D6882;
+            background: #F4F3FC;
             padding: 6px 12px;
             border-radius: 20px;
         }
@@ -97,10 +97,10 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-top: 1px solid #f1f5f9;
+            border-top: 1px solid #F4F3FC;
             padding-top: 4mm;
             font-size: 11px;
-            color: #94a3b8;
+            color: #55627E;
             font-weight: 500;
         }
 
@@ -113,7 +113,7 @@
         .dot-accent {
             width: 6px;
             height: 6px;
-            background-color: #2563eb;
+            background-color: #2F5FA3;
             border-radius: 50%;
         }
 
@@ -151,31 +151,31 @@
         /* ===== CARDS ===== */
         .card {
             background: #ffffff;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #D8DFF2;
             border-radius: 12px;
             padding: 16px 20px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+            box-shadow: 0 1px 3px rgba(30, 42, 68,0.02);
             position: relative;
         }
 
         .card-blue {
-            background: linear-gradient(135deg, #f8fafc, #eff6ff);
-            border-color: #bfdbfe;
+            background: linear-gradient(135deg, #E9E8F8, #E3EEFC);
+            border-color: #C7DCF8;
         }
 
         .card-red {
-            background: linear-gradient(135deg, #fcfcfd, #fef2f2);
-            border-color: #fca5a5;
+            background: linear-gradient(135deg, #FFFFFF, #FDF0F0);
+            border-color: #F3C1C1;
         }
 
         .card-green {
-            background: linear-gradient(135deg, #f8fafc, #f0fdf4);
-            border-color: #bbf7d0;
+            background: linear-gradient(135deg, #E9E8F8, #DFF5E9);
+            border-color: #DFF5E9;
         }
 
         .card-dark {
-            background: #0f172a;
-            color: #f8fafc;
+            background: #1E2A44;
+            color: #E9E8F8;
             border: none;
         }
 
@@ -183,7 +183,7 @@
             font-family: 'Outfit', sans-serif;
             font-size: 13px;
             font-weight: 700;
-            color: #475569;
+            color: #55627E;
             text-transform: uppercase;
             letter-spacing: 1.2px;
             margin-bottom: 8px;
@@ -192,19 +192,19 @@
             gap: 6px;
         }
 
-        .card-blue .ctitle { color: #1d4ed8; }
-        .card-red .ctitle { color: #b91c1c; }
+        .card-blue .ctitle { color: #2F5FA3; }
+        .card-red .ctitle { color: #A93232; }
         .card-green .ctitle { color: #15803d; }
-        .card-dark .ctitle { color: #38bdf8; }
+        .card-dark .ctitle { color: #8DB9F0; }
 
         .card p {
             font-size: 13px;
             line-height: 1.6;
-            color: #334155;
+            color: #A9BEE6;
         }
 
         .card-dark p {
-            color: #cbd5e1;
+            color: #C9D4EC;
         }
 
         .card ul {
@@ -218,24 +218,24 @@
             padding-left: 18px;
             position: relative;
             margin-bottom: 4px;
-            color: #334155;
+            color: #A9BEE6;
         }
 
         .card-dark li {
-            color: #cbd5e1;
+            color: #C9D4EC;
         }
 
         .card li::before {
             content: "✦";
             position: absolute;
             left: 0;
-            color: #3b82f6;
+            color: #5B8BD4;
             font-weight: 700;
         }
 
-        .card-red li::before { color: #ef4444; }
-        .card-green li::before { color: #22c55e; }
-        .card-dark li::before { color: #38bdf8; }
+        .card-red li::before { color: #D64545; }
+        .card-green li::before { color: #1FA97A; }
+        .card-dark li::before { color: #8DB9F0; }
 
         /* ===== STAT BADGES ===== */
         .stats-container {
@@ -247,18 +247,18 @@
         .stat-card {
             flex: 1;
             background: #ffffff;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #D8DFF2;
             border-radius: 12px;
             padding: 14px 10px;
             text-align: center;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.01);
+            box-shadow: 0 1px 3px rgba(30, 42, 68,0.01);
         }
 
         .stat-card .val {
             font-family: 'Outfit', sans-serif;
             font-size: 30px;
             font-weight: 800;
-            color: #2563eb;
+            color: #2F5FA3;
             line-height: 1.1;
         }
 
@@ -266,18 +266,18 @@
             font-size: 10px;
             text-transform: uppercase;
             letter-spacing: 0.8px;
-            color: #64748b;
+            color: #5D6882;
             font-weight: 700;
             margin-top: 4px;
         }
 
         .stat-card.highlighted {
-            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            background: linear-gradient(135deg, #2F5FA3, #2F5FA3);
             border: none;
         }
 
         .stat-card.highlighted .val { color: #ffffff; }
-        .stat-card.highlighted .lbl { color: rgba(255,255,255,0.8); }
+        .stat-card.highlighted .lbl { color: rgba(30, 42, 68,0.8); }
 
         /* ===== TABLES ===== */
         table {
@@ -288,7 +288,7 @@
         }
 
         th {
-            background: #0f172a;
+            background: #1E2A44;
             color: #ffffff;
             padding: 8px 12px;
             text-align: left;
@@ -300,30 +300,30 @@
 
         td {
             padding: 7px 12px;
-            border-bottom: 1px solid #e2e8f0;
-            color: #334155;
+            border-bottom: 1px solid #D8DFF2;
+            color: #A9BEE6;
         }
 
         tr:nth-child(even) td {
-            background: #f8fafc;
+            background: #E9E8F8;
         }
 
         .bad-text {
-            color: #ef4444;
+            color: #D64545;
             font-weight: 700;
         }
 
         .good-text {
-            color: #22c55e;
+            color: #1FA97A;
             font-weight: 700;
         }
 
         /* ===== TAGS ===== */
         .tag {
             display: inline-block;
-            background: #eff6ff;
-            color: #1e40af;
-            border: 1px solid #dbeafe;
+            background: #E3EEFC;
+            color: #2F5FA3;
+            border: 1px solid #E3EEFC;
             padding: 4px 10px;
             border-radius: 12px;
             font-size: 11px;
@@ -332,20 +332,20 @@
         }
 
         .tag-g {
-            background: #f0fdf4;
-            color: #166534;
+            background: #DFF5E9;
+            color: #117A55;
             border-color: #dcfce7;
         }
 
         .tag-r {
-            background: #fef2f2;
-            color: #991b1b;
+            background: #FDF0F0;
+            color: #A93232;
             border-color: #fee2e2;
         }
 
         /* ===== DIAGRAMS ===== */
         .diagram-container {
-            background: #0f172a;
+            background: #1E2A44;
             border-radius: 12px;
             padding: 16px;
             display: flex;
@@ -353,7 +353,7 @@
             align-items: center;
             justify-content: center;
             gap: 12px;
-            color: #cbd5e1;
+            color: #C9D4EC;
         }
 
         .diag-row {
@@ -365,8 +365,8 @@
         }
 
         .diag-box {
-            background: #1e293b;
-            border: 1.5px solid #38bdf8;
+            background: #33415E;
+            border: 1.5px solid #8DB9F0;
             border-radius: 8px;
             padding: 8px 12px;
             text-align: center;
@@ -376,7 +376,7 @@
         }
 
         .diag-box.server {
-            border-color: #f59e0b;
+            border-color: #D97B52;
         }
 
         .diag-arrow {
@@ -384,14 +384,14 @@
             flex-direction: column;
             align-items: center;
             font-size: 11px;
-            color: #38bdf8;
+            color: #8DB9F0;
             font-weight: 700;
         }
 
         .diag-arrow-line {
             width: 2px;
             height: 20px;
-            background: #38bdf8;
+            background: #8DB9F0;
         }
 
         /* ===== ROADMAP ===== */
@@ -402,8 +402,8 @@
 
         .roadmap-step {
             flex: 1;
-            background: #f8fafc;
-            border: 1.5px solid #e2e8f0;
+            background: #E9E8F8;
+            border: 1.5px solid #D8DFF2;
             border-radius: 12px;
             padding: 12px 10px;
             text-align: center;
@@ -411,12 +411,12 @@
         }
 
         .roadmap-step.active {
-            border-color: #22c55e;
-            background: #f0fdf4;
+            border-color: #1FA97A;
+            background: #DFF5E9;
         }
 
         .roadmap-step.active .step-num {
-            background: #22c55e;
+            background: #1FA97A;
             color: #ffffff;
         }
 
@@ -424,8 +424,8 @@
             width: 24px;
             height: 24px;
             border-radius: 50%;
-            background: #e2e8f0;
-            color: #475569;
+            background: #D8DFF2;
+            color: #55627E;
             font-size: 11px;
             font-weight: 700;
             display: flex;
@@ -438,17 +438,17 @@
             font-family: 'Outfit', sans-serif;
             font-size: 12.5px;
             font-weight: 700;
-            color: #0f172a;
+            color: #1E2A44;
             margin-bottom: 4px;
         }
 
         .roadmap-step.active .step-title {
-            color: #166534;
+            color: #117A55;
         }
 
         .roadmap-step .step-desc {
             font-size: 10px;
-            color: #64748b;
+            color: #5D6882;
             line-height: 1.4;
         }
 
@@ -456,7 +456,7 @@
         .cover-slide {
             justify-content: center;
             align-items: center;
-            background: radial-gradient(circle at 10% 20%, #0f172a 0%, #1e293b 100%);
+            background: radial-gradient(circle at 10% 20%, #1E2A44 0%, #33415E 100%);
             color: #ffffff;
             border: none;
             padding: 0;
@@ -467,18 +467,18 @@
         }
 
         .cover-card {
-            background: rgba(15, 23, 42, 0.65);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.65);
+            border: 1px solid rgba(30, 42, 68, 0.1);
             border-radius: 20px;
             padding: 36px 48px;
             max-width: 900px;
             text-align: center;
             backdrop-filter: blur(10px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            box-shadow: 0 20px 40px rgba(30, 42, 68,0.3);
         }
 
         .cover-badge {
-            background: linear-gradient(90deg, #3b82f6, #06b6d4);
+            background: linear-gradient(90deg, #5B8BD4, #F5B69E);
             color: #ffffff;
             font-size: 11px;
             font-weight: 800;
@@ -501,7 +501,7 @@
 
         .cover-subtitle {
             font-size: 16px;
-            color: #38bdf8;
+            color: #8DB9F0;
             font-weight: 500;
             margin-bottom: 28px;
             line-height: 1.5;
@@ -510,7 +510,7 @@
         .cover-divider {
             width: 120px;
             height: 4px;
-            background: linear-gradient(90deg, #38bdf8, #10b981);
+            background: linear-gradient(90deg, #8DB9F0, #117A55);
             border-radius: 2px;
             margin: 0 auto 24px;
         }
@@ -520,11 +520,11 @@
             justify-content: center;
             gap: 30px;
             font-size: 12.5px;
-            color: #94a3b8;
+            color: #55627E;
         }
 
         .cover-meta span b {
-            color: #f1f5f9;
+            color: #F4F3FC;
         }
 
         /* ===== CANVAS ===== */
@@ -532,8 +532,8 @@
             display: grid;
             grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
             gap: 2px;
-            background: #e2e8f0;
-            border: 1px solid #cbd5e1;
+            background: #D8DFF2;
+            border: 1px solid #C9D4EC;
             border-radius: 12px;
             overflow: hidden;
         }
@@ -543,18 +543,18 @@
             padding: 12px 14px;
             font-size: 12px;
             line-height: 1.5;
-            color: #334155;
+            color: #A9BEE6;
         }
 
         .ccell .ct {
             font-family: 'Outfit', sans-serif;
             font-size: 11px;
             font-weight: 700;
-            color: #2563eb;
+            color: #2F5FA3;
             text-transform: uppercase;
             letter-spacing: 1px;
             margin-bottom: 6px;
-            border-bottom: 1px solid #e2e8f0;
+            border-bottom: 1px solid #D8DFF2;
             padding-bottom: 3px;
         }
 
@@ -564,31 +564,31 @@
 
         /* ===== ALERTS & CALLOUTS ===== */
         .alert-callout {
-            background: #eff6ff;
-            border-left: 4px solid #2563eb;
+            background: #E3EEFC;
+            border-left: 4px solid #2F5FA3;
             padding: 8px 12px;
             border-radius: 0 8px 8px 0;
             font-size: 11.5px;
             line-height: 1.5;
-            color: #1e3a8a;
+            color: #1E2A44;
             margin-top: 6px;
         }
 
         .alert-callout.alert-red {
-            background: #fef2f2;
-            border-left-color: #ef4444;
-            color: #991b1b;
+            background: #FDF0F0;
+            border-left-color: #D64545;
+            color: #A93232;
         }
 
         .alert-callout.alert-green {
-            background: #f0fdf4;
-            border-left-color: #22c55e;
-            color: #166534;
+            background: #DFF5E9;
+            border-left-color: #1FA97A;
+            color: #117A55;
         }
 
         .highlight-text {
             font-weight: 700;
-            color: #2563eb;
+            color: #2F5FA3;
         }
 
         /* ===== PRINT STYLE ADJUSTMENTS ===== */
@@ -607,7 +607,7 @@
             }
 
             .cover-slide {
-                background: #0f172a !important;
+                background: #1E2A44 !important;
             }
         }
 
@@ -615,6 +615,17 @@
             size: A4 landscape;
             margin: 0;
         }
+
+        /* Powder Blue / Lavender / Peach theme */
+        .cover-slide { background: linear-gradient(135deg, #E9E8F8 0%, #DCE9FB 55%, #FBE3D7 100%); color: #1E2A44; }
+        .cover-card { background: rgba(255,255,255,0.78); border-color: rgba(141,185,240,0.55); box-shadow: 0 20px 44px rgba(30,42,68,0.14); }
+        .cover-badge { background: linear-gradient(90deg, #2F5FA3, #B85C36); }
+        .cover-title { color: #1E2A44; }
+        .cover-subtitle { color: #2F5FA3; }
+        .cover-divider { background: linear-gradient(90deg, #8DB9F0, #F5B69E); }
+        .cover-meta { color: #55627E; }
+        .cover-meta span b { color: #1E2A44; }
+        @media print { .cover-slide { background: #E9E8F8 !important; } }
     </style>
 </head>
 
@@ -627,7 +638,7 @@
             <h1 class="cover-title">FedVision</h1>
             <p class="cover-subtitle">Privacy-Preserving AI Surveillance Platform<br>for 5G-Connected Smart Camera Networks</p>
             <div class="cover-divider"></div>
-            <div class="cover-meta" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; text-align: left; max-width: 820px; margin: 0 auto; font-size: 12.5px; border-top: 1px dashed rgba(255,255,255,0.15); padding-top: 14px; line-height: 1.5;">
+            <div class="cover-meta" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; text-align: left; max-width: 820px; margin: 0 auto; font-size: 12.5px; border-top: 1px dashed rgba(30, 42, 68,0.15); padding-top: 14px; line-height: 1.5;">
                 <span><b>Founder:</b> Bhoopendra Singh Bhadauria</span>
                 <span><b>Category:</b> DeepTech — Student Innovator</span>
                 <span><b>Institute:</b> Central University of Haryana, Mahendragarh</span>
@@ -652,8 +663,8 @@
             <div class="grid-2">
                 <div class="card card-blue" style="display: flex; flex-direction: column; justify-content: center;">
                     <div class="ctitle">🎯 The Hook</div>
-                    <p style="font-size: 16px; font-weight: 700; color: #1e40af; line-height: 1.5; margin-bottom: 8px;">
-                        "What if every security camera in India could learn from every other camera — <span style="color: #10b981;">without sharing a single frame of video?</span>"
+                    <p style="font-size: 16px; font-weight: 700; color: #2F5FA3; line-height: 1.5; margin-bottom: 8px;">
+                        "What if every security camera in India could learn from every other camera — <span style="color: #117A55;">without sharing a single frame of video?</span>"
                     </p>
                     <p>We have engineered a system that makes this possible today. Upgrading legacy CCTV cameras to private, intelligent networks without cloud dependencies.</p>
                 </div>
@@ -720,7 +731,7 @@
                     <div class="ctitle">⚖️ 3. Privacy & Legal Violations (DPDP)</div>
                     <p style="margin-bottom: 6px; font-weight: 600;">Data privacy laws make centralized storage a liability:</p>
                     <ul style="font-size: 11.5px;">
-                        <li>Under India's new <span class="highlight-text" style="color: #b91c1c;">Digital Personal Data Protection (DPDP) Act, 2023</span>, streaming and storing public surveillance footage centrally on external servers invites strict penalties (fines up to ₹250 Crore).</li>
+                        <li>Under India's new <span class="highlight-text" style="color: #A93232;">Digital Personal Data Protection (DPDP) Act, 2023</span>, streaming and storing public surveillance footage centrally on external servers invites strict penalties (fines up to ₹250 Crore).</li>
                     </ul>
                 </div>
                 <div class="card card-red">
@@ -763,7 +774,7 @@
                 </div>
                 
                 <div class="diagram-container">
-                    <div style="font-size: 12px; font-weight: 700; color: #38bdf8; margin-bottom: 4px;">DECENTRALIZED WEIGHT SYNC OVER 5G</div>
+                    <div style="font-size: 12px; font-weight: 700; color: #8DB9F0; margin-bottom: 4px;">DECENTRALIZED WEIGHT SYNC OVER 5G</div>
                     <div class="diag-row">
                         <div class="diag-box">📹 Edge Box 1<br>(Local Video)</div>
                         <div class="diag-box">📹 Edge Box 2<br>(Local Video)</div>
@@ -774,7 +785,7 @@
                             <span style="font-size: 9px;">Weights (~10 MB)</span>
                             <div class="diag-arrow-line" style="height: 15px;"></div>
                         </div>
-                        <div style="font-size: 10px; color: #ef4444; font-weight: 700;">🚫 NO RAW VIDEO TRANSMITTED</div>
+                        <div style="font-size: 10px; color: #D64545; font-weight: 700;">🚫 NO RAW VIDEO TRANSMITTED</div>
                         <div class="diag-arrow">
                             <span style="font-size: 9px;">Weights (~10 MB)</span>
                             <div class="diag-arrow-line" style="height: 15px;"></div>
@@ -782,8 +793,8 @@
                     </div>
                     <div class="diag-box server" style="min-width: 220px;">🌐 Central FL Server (Flower FedAvg Strategy)</div>
                     <div class="diag-arrow" style="margin-top: -6px;">
-                        <div class="diag-arrow-line" style="height: 12px; background: #22c55e;"></div>
-                        <span style="color: #22c55e; font-size: 9px;">Broadcast Aggregated Model to All Gateways</span>
+                        <div class="diag-arrow-line" style="height: 12px; background: #1FA97A;"></div>
+                        <span style="color: #1FA97A; font-size: 9px;">Broadcast Aggregated Model to All Gateways</span>
                     </div>
                 </div>
             </div>
@@ -862,7 +873,7 @@
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 10px; margin-top: 6px; color: #64748b; font-style: italic; line-height: 1.3;">
+                    <p style="font-size: 10px; margin-top: 6px; color: #5D6882; font-style: italic; line-height: 1.3;">
                         <b>Runtime Optimization:</b> The compilation speed improved by <b>48%</b> in Run 2 (from 790s to 410s) due to PyTorch graph caching, VRAM memory pooling, and CUDA kernel caching.
                     </p>
                 </div>
@@ -958,7 +969,7 @@
                     </ul>
                 </div>
             </div>
-            <h3 style="font-family: 'Outfit', sans-serif; font-size: 12px; font-weight: 700; color: #0f172a; margin-top: 10px; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.8px;">📍 Product Development Roadmap</h3>
+            <h3 style="font-family: 'Outfit', sans-serif; font-size: 12px; font-weight: 700; color: #1E2A44; margin-top: 10px; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.8px;">📍 Product Development Roadmap</h3>
             <div class="roadmap-container">
                 <div class="roadmap-step active">
                     <div class="step-num">1</div>
@@ -1099,7 +1110,7 @@
                 </div>
                 <div class="ccell">
                     <div class="ct">Unique Value Prop</div>
-                    <span style="color: #2563eb; font-weight: 700;">"Self-learning surveillance: 90% cheaper, 100% private, and smarter daily — with zero cloud dependencies."</span>
+                    <span style="color: #2F5FA3; font-weight: 700;">"Self-learning surveillance: 90% cheaper, 100% private, and smarter daily — with zero cloud dependencies."</span>
                 </div>
                 <div class="ccell">
                     <div class="ct">Unfair Advantage</div>
@@ -1220,7 +1231,7 @@
                                 <td class="bad-text">₹50K/month</td>
                                 <td class="good-text">Standard 5G SIM plan</td>
                             </tr>
-                            <tr style="border-top: 1.5px solid #e2e8f0; background: #f8fafc; font-weight: 700;">
+                            <tr style="border-top: 1.5px solid #D8DFF2; background: #E9E8F8; font-weight: 700;">
                                 <td>5-Year Total Cost</td>
                                 <td class="bad-text">₹1.8 – 3.6 Crore</td>
                                 <td class="good-text">₹12 – 18 Lakh</td>
@@ -1231,7 +1242,7 @@
             </div>
             <div class="stats-container" style="margin-top: 12px; margin-bottom: 0;">
                 <div class="stat-card" style="padding: 10px 4px;">
-                    <div class="val" style="color: #ef4444; font-size: 26px;">₹1.8 Crore+</div>
+                    <div class="val" style="color: #D64545; font-size: 26px;">₹1.8 Crore+</div>
                     <div class="lbl">Cloud AI Cost</div>
                 </div>
                 <div class="stat-card highlighted" style="padding: 10px 4px;">
@@ -1239,7 +1250,7 @@
                     <div class="lbl">FedVision Cost</div>
                 </div>
                 <div class="stat-card" style="padding: 10px 4px;">
-                    <div class="val" style="color: #10b981; font-size: 26px;">90% Saving</div>
+                    <div class="val" style="color: #117A55; font-size: 26px;">90% Saving</div>
                     <div class="lbl">TCO Reduction</div>
                 </div>
             </div>
@@ -1266,11 +1277,11 @@
                 <div class="card card-blue" style="padding: 20px;">
                     <div style="display: flex; gap: 20px; align-items: flex-start;">
                         <div style="min-width: 130px; text-align: center;">
-                            <div style="width: 70px; height: 70px; border-radius: 50%; background: #2563eb; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: #fff;">
+                            <div style="width: 70px; height: 70px; border-radius: 50%; background: #2F5FA3; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: #fff;">
                                 👨‍💻
                             </div>
-                            <b style="font-size: 13.5px; color: #0f172a; display: block; line-height: 1.3;">Bhoopendra S. Bhadauria</b>
-                            <p style="font-size: 10.5px; color: #2563eb; font-weight: 700; margin-top: 2px;">Solo Founder & CEO</p>
+                            <b style="font-size: 13.5px; color: #1E2A44; display: block; line-height: 1.3;">Bhoopendra S. Bhadauria</b>
+                            <p style="font-size: 10.5px; color: #2F5FA3; font-weight: 700; margin-top: 2px;">Solo Founder & CEO</p>
                         </div>
                         <div>
                             <div class="ctitle">Background & Expertise</div>
@@ -1285,11 +1296,11 @@
                 <div class="card" style="padding: 20px;">
                     <div style="display: flex; gap: 20px; align-items: flex-start;">
                         <div style="min-width: 130px; text-align: center;">
-                            <div style="width: 70px; height: 70px; border-radius: 50%; background: #475569; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: #fff;">
+                            <div style="width: 70px; height: 70px; border-radius: 50%; background: #55627E; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: #fff;">
                                 🎓
                             </div>
-                            <b style="font-size: 13.5px; color: #0f172a; display: block; line-height: 1.3;">Dr. Sushil Kumar</b>
-                            <p style="font-size: 10.5px; color: #64748b; font-weight: 700; margin-top: 2px;">Academic Advisor</p>
+                            <b style="font-size: 13.5px; color: #1E2A44; display: block; line-height: 1.3;">Dr. Sushil Kumar</b>
+                            <p style="font-size: 10.5px; color: #5D6882; font-weight: 700; margin-top: 2px;">Academic Advisor</p>
                         </div>
                         <div>
                             <div class="ctitle">Guidance & Support</div>
@@ -1323,12 +1334,12 @@
         <div class="slide-content">
             <div class="grid-2">
                 <div class="card card-blue" style="display: flex; flex-direction: column; justify-content: center; padding: 22px;">
-                    <div class="ctitle" style="font-size: 12px; margin-bottom: 6px; color: #2563eb;">🎯 The Strategic Vision</div>
-                    <p style="font-size: 13px; line-height: 1.55; color: #334155; margin-bottom: 12px; font-style: italic;">
+                    <div class="ctitle" style="font-size: 12px; margin-bottom: 6px; color: #2F5FA3;">🎯 The Strategic Vision</div>
+                    <p style="font-size: 13px; line-height: 1.55; color: #A9BEE6; margin-bottom: 12px; font-style: italic;">
                         "India is deploying millions of cameras under the Smart City Mission. The current cloud approach is a privacy disaster and economic black hole. I believe AI surveillance can be <b>private, affordable, and self-improving</b> — and I've built the working proof."
                     </p>
-                    <div style="border-top: 1.5px dashed #bfdbfe; padding-top: 10px; text-align: center;">
-                        <div style="font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 800; color: #1e3a8a;">
+                    <div style="border-top: 1.5px dashed #C7DCF8; padding-top: 10px; text-align: center;">
+                        <div style="font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 800; color: #1E2A44;">
                             "Making surveillance smarter — not scarier."
                         </div>
                     </div>
@@ -1347,9 +1358,9 @@
             </div>
         </div>
 
-        <div class="slide-footer" style="border-top: 1px solid #e2e8f0; padding-top: 4mm;">
-            <div class="footer-left" style="font-size: 12.5px; font-weight: 700; color: #0f172a;">Bhoopendra Singh Bhadauria</div>
-            <div style="font-size: 12.5px; font-weight: 600; color: #2563eb;">bhoopendrasinghbhadauria5@gmail.com | +91 9294824187</div>
+        <div class="slide-footer" style="border-top: 1px solid #D8DFF2; padding-top: 4mm;">
+            <div class="footer-left" style="font-size: 12.5px; font-weight: 700; color: #1E2A44;">Bhoopendra Singh Bhadauria</div>
+            <div style="font-size: 12.5px; font-weight: 600; color: #2F5FA3;">bhoopendrasinghbhadauria5@gmail.com | +91 9294824187</div>
         </div>
     </div>
 

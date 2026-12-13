@@ -119,9 +119,9 @@ const PitchDeckScene = ({ variant = 'hero' }) => {
         className="fed-arch__server"
         animate={{
           boxShadow: [
-            '0 0 0 rgba(245, 158, 11, 0)',
-            '0 0 34px rgba(245, 158, 11, 0.22)',
-            '0 0 0 rgba(245, 158, 11, 0)'
+            '0 0 0 rgba(245, 182, 158, 0)',
+            '0 0 34px rgba(245, 182, 158, 0.22)',
+            '0 0 0 rgba(245, 182, 158, 0)'
           ]
         }}
         transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut' }}

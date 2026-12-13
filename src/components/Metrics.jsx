@@ -17,11 +17,11 @@ const benchmarkRoundsData = [
 ];
 
 const hardwareTelemetry = [
-  { metric: 'Bandwidth Saved', value: '99.96%', desc: '10MB weights vs continuous 4K video stream', icon: Zap, color: '#10b981' },
-  { metric: 'Battery Extension', value: '18x Longer', desc: 'Auto-sleep down to <50mW when idle; wakes on motion trigger', icon: BatteryCharging, color: '#06b6d4' },
-  { metric: 'Compilation Speed', value: '410s / epoch', desc: '48% faster via CUDA Graph caching & VRAM pooling', icon: Cpu, color: '#3b82f6' },
-  { metric: 'Hot-Swap Latency', value: '<50 ms', desc: 'Zero downtime model replacement on live edge cameras', icon: Activity, color: '#8b5cf6' },
-  { metric: 'Privacy Compliance', value: '100%', desc: 'DPDP & GDPR compliant (Zero raw video transfer)', icon: ShieldCheck, color: '#ec4899' }
+  { metric: 'Bandwidth Saved', value: '99.96%', desc: '10MB weights vs continuous 4K video stream', icon: Zap, color: '#117A55' },
+  { metric: 'Battery Extension', value: '18x Longer', desc: 'Auto-sleep down to <50mW when idle; wakes on motion trigger', icon: BatteryCharging, color: '#B85C36' },
+  { metric: 'Compilation Speed', value: '410s / epoch', desc: '48% faster via CUDA Graph caching & VRAM pooling', icon: Cpu, color: '#2F5FA3' },
+  { metric: 'Hot-Swap Latency', value: '<50 ms', desc: 'Zero downtime model replacement on live edge cameras', icon: Activity, color: '#6C63B8' },
+  { metric: 'Privacy Compliance', value: '100%', desc: 'DPDP & GDPR compliant (Zero raw video transfer)', icon: ShieldCheck, color: '#B85C36' }
 ];
 
 const Metrics = () => {
@@ -136,11 +136,11 @@ const Metrics = () => {
     <section id="metrics" className="section" style={{ position: 'relative' }}>
       <div className="container">
         <div className="section-header">
-          <span className="section-subtitle" style={{ textTransform: 'uppercase', letterSpacing: '1.5px', color: '#3b82f6', fontWeight: 600 }}>
+          <span className="section-subtitle" style={{ textTransform: 'uppercase', letterSpacing: '1.5px', color: '#2F5FA3', fontWeight: 600 }}>
             Empirical Validation
           </span>
           <h2 className="section-title">Real Benchmark Data Explorer</h2>
-          <p style={{ color: '#94a3b8', maxWidth: '650px', margin: '12px auto 0', fontSize: '15px' }}>
+          <p style={{ color: '#55627E', maxWidth: '650px', margin: '12px auto 0', fontSize: '15px' }}>
             Watch live simulated convergence or inspect authentic empirical metrics collected from 10 consecutive Federated Learning rounds.
           </p>
         </div>
@@ -177,9 +177,9 @@ const Metrics = () => {
               style={{ gap: '24px' }}
             >
               {/* Left Column: Interactive Round Selector & Table */}
-              <div className="card" style={{ background: 'rgba(15, 23, 42, 0.65)', backdropFilter: 'blur(12px)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '16px', padding: '24px' }}>
+              <div className="card" style={{ background: 'rgba(255, 255, 255, 0.65)', backdropFilter: 'blur(12px)', border: '1px solid rgba(30, 42, 68, 0.08)', borderRadius: '16px', padding: '24px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
-                  <div className="ctitle" style={{ fontSize: '17px', fontWeight: 600, color: '#f8fafc', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                  <div className="ctitle" style={{ fontSize: '17px', fontWeight: 600, color: '#1E2A44', display: 'flex', alignItems: 'center', gap: '8px' }}>
                     📈 FL Round Selector
                   </div>
 
@@ -191,9 +191,9 @@ const Metrics = () => {
                       alignItems: 'center',
                       gap: '6px',
                       fontSize: '12px',
-                      background: isPlaying ? 'rgba(16, 185, 129, 0.15)' : 'rgba(234, 179, 8, 0.15)',
-                      color: isPlaying ? '#34d399' : '#facc15',
-                      border: isPlaying ? '1px solid rgba(16, 185, 129, 0.3)' : '1px solid rgba(234, 179, 8, 0.3)',
+                      background: isPlaying ? 'rgba(21, 148, 103, 0.15)' : 'rgba(245, 182, 158, 0.15)',
+                      color: isPlaying ? '#1FA97A' : '#D97B52',
+                      border: isPlaying ? '1px solid rgba(21, 148, 103, 0.3)' : '1px solid rgba(245, 182, 158, 0.3)',
                       padding: '4px 12px',
                       borderRadius: '12px',
                       fontWeight: 600,
@@ -215,13 +215,13 @@ const Metrics = () => {
                         padding: '6px 12px',
                         borderRadius: '8px',
                         border: 'none',
-                        background: selectedRoundIdx === idx ? '#3b82f6' : 'rgba(255, 255, 255, 0.05)',
-                        color: selectedRoundIdx === idx ? '#ffffff' : '#94a3b8',
+                        background: selectedRoundIdx === idx ? '#2F5FA3' : 'rgba(30, 42, 68, 0.05)',
+                        color: selectedRoundIdx === idx ? '#ffffff' : '#55627E',
                         fontSize: '12px',
                         fontWeight: selectedRoundIdx === idx ? 600 : 400,
                         cursor: 'pointer',
                         transition: 'all 0.2s ease',
-                        boxShadow: selectedRoundIdx === idx ? '0 0 10px rgba(59, 130, 246, 0.5)' : 'none'
+                        boxShadow: selectedRoundIdx === idx ? '0 0 10px rgba(141, 185, 240, 0.5)' : 'none'
                       }}
                     >
                       R{d.round}
@@ -235,37 +235,37 @@ const Metrics = () => {
                   initial={{ opacity: 0.7, scale: 0.99 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.2 }}
-                  style={{ background: 'rgba(30, 41, 59, 0.5)', borderRadius: '12px', padding: '16px', border: '1px solid rgba(255,255,255,0.05)' }}
+                  style={{ background: 'rgba(244, 243, 252, 0.5)', borderRadius: '12px', padding: '16px', border: '1px solid rgba(30, 42, 68,0.05)' }}
                 >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '8px' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', borderBottom: '1px solid rgba(30, 42, 68,0.08)', paddingBottom: '8px' }}>
                     <span style={{ fontWeight: 600, color: '#f1f5f9', fontSize: '15px' }}>{selectedData.label} Metrics</span>
-                    <span style={{ fontSize: '12px', color: '#10b981', background: 'rgba(16, 185, 129, 0.1)', padding: '2px 8px', borderRadius: '6px' }}>
+                    <span style={{ fontSize: '12px', color: '#117A55', background: 'rgba(21, 148, 103, 0.1)', padding: '2px 8px', borderRadius: '6px' }}>
                       {selectedData.status}
                     </span>
                   </div>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px', textAlign: 'center' }}>
-                    <div style={{ background: 'rgba(15, 23, 42, 0.4)', padding: '10px', borderRadius: '8px' }}>
-                      <div style={{ fontSize: '11px', color: '#94a3b8', marginBottom: '4px' }}>Precision</div>
-                      <div style={{ fontSize: '18px', fontWeight: 700, color: selectedData.precision === 100 ? '#10b981' : '#38bdf8' }}>
+                    <div style={{ background: 'rgba(255, 255, 255, 0.4)', padding: '10px', borderRadius: '8px' }}>
+                      <div style={{ fontSize: '11px', color: '#55627E', marginBottom: '4px' }}>Precision</div>
+                      <div style={{ fontSize: '18px', fontWeight: 700, color: selectedData.precision === 100 ? '#117A55' : '#5B8BD4' }}>
                         {selectedData.precision.toFixed(2)}%
                       </div>
                     </div>
-                    <div style={{ background: 'rgba(15, 23, 42, 0.4)', padding: '10px', borderRadius: '8px' }}>
-                      <div style={{ fontSize: '11px', color: '#94a3b8', marginBottom: '4px' }}>mAP @ 50</div>
-                      <div style={{ fontSize: '18px', fontWeight: 700, color: '#f43f5e' }}>
+                    <div style={{ background: 'rgba(255, 255, 255, 0.4)', padding: '10px', borderRadius: '8px' }}>
+                      <div style={{ fontSize: '11px', color: '#55627E', marginBottom: '4px' }}>mAP @ 50</div>
+                      <div style={{ fontSize: '18px', fontWeight: 700, color: '#C94F6D' }}>
                         {selectedData.mAP.toFixed(2)}%
                       </div>
                     </div>
-                    <div style={{ background: 'rgba(15, 23, 42, 0.4)', padding: '10px', borderRadius: '8px' }}>
-                      <div style={{ fontSize: '11px', color: '#94a3b8', marginBottom: '4px' }}>Recall</div>
-                      <div style={{ fontSize: '18px', fontWeight: 700, color: '#a855f7' }}>
+                    <div style={{ background: 'rgba(255, 255, 255, 0.4)', padding: '10px', borderRadius: '8px' }}>
+                      <div style={{ fontSize: '11px', color: '#55627E', marginBottom: '4px' }}>Recall</div>
+                      <div style={{ fontSize: '18px', fontWeight: 700, color: '#6C63B8' }}>
                         {selectedData.recall.toFixed(2)}%
                       </div>
                     </div>
                   </div>
 
-                  <div style={{ marginTop: '12px', fontSize: '12px', color: '#64748b', display: 'flex', justifyContent: 'space-between' }}>
+                  <div style={{ marginTop: '12px', fontSize: '12px', color: '#5D6882', display: 'flex', justifyContent: 'space-between' }}>
                     <span>Cumulative Elapsed Time: <b>{selectedData.time} mins</b></span>
                     <span>FL Cycle Sync: <b>Active</b></span>
                   </div>
@@ -273,30 +273,30 @@ const Metrics = () => {
               </div>
 
               {/* Right Column: Dynamic Progressive Precision Curve SVG Chart */}
-              <div className="card" style={{ background: 'rgba(15, 23, 42, 0.65)', backdropFilter: 'blur(12px)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '16px', padding: '24px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+              <div className="card" style={{ background: 'rgba(255, 255, 255, 0.65)', backdropFilter: 'blur(12px)', border: '1px solid rgba(30, 42, 68, 0.08)', borderRadius: '16px', padding: '24px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                 <div>
-                  <div className="ctitle" style={{ fontSize: '17px', fontWeight: 600, color: '#f8fafc', marginBottom: '6px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="ctitle" style={{ fontSize: '17px', fontWeight: 600, color: '#1E2A44', marginBottom: '6px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <span>📊 Live Precision Scaling Curve</span>
-                    {isPlaying && <span style={{ fontSize: '11px', color: '#10b981', fontWeight: 400 }}>● Live Drawing</span>}
+                    {isPlaying && <span style={{ fontSize: '11px', color: '#117A55', fontWeight: 400 }}>● Live Drawing</span>}
                   </div>
-                  <p style={{ fontSize: '13px', color: '#94a3b8', marginBottom: '16px' }}>
+                  <p style={{ fontSize: '13px', color: '#55627E', marginBottom: '16px' }}>
                     Empirical data showing Precision ascending from <b>91.24%</b> in Round 0 to a flawless <b>100.00%</b> by Round 9.
                   </p>
                 </div>
 
                 {/* Custom SVG Line Chart with Live Progressive Path */}
-                <div style={{ width: '100%', background: 'rgba(15, 23, 42, 0.8)', borderRadius: '12px', padding: '12px', border: '1px solid rgba(255,255,255,0.05)' }}>
+                <div style={{ width: '100%', background: 'rgba(255, 255, 255, 0.8)', borderRadius: '12px', padding: '12px', border: '1px solid rgba(30, 42, 68,0.05)' }}>
                   <svg viewBox={`0 0 ${chartWidth} ${chartHeight}`} style={{ width: '100%', height: 'auto', overflow: 'visible' }}>
                     {/* Grid lines */}
-                    <line x1={padding} y1={padding} x2={chartWidth - padding} y2={padding} stroke="rgba(255,255,255,0.05)" strokeDasharray="4 4" />
-                    <line x1={padding} y1={chartHeight / 2} x2={chartWidth - padding} y2={chartHeight / 2} stroke="rgba(255,255,255,0.05)" strokeDasharray="4 4" />
-                    <line x1={padding} y1={chartHeight - padding} x2={chartWidth - padding} y2={chartHeight - padding} stroke="rgba(255,255,255,0.1)" />
+                    <line x1={padding} y1={padding} x2={chartWidth - padding} y2={padding} stroke="rgba(30, 42, 68,0.05)" strokeDasharray="4 4" />
+                    <line x1={padding} y1={chartHeight / 2} x2={chartWidth - padding} y2={chartHeight / 2} stroke="rgba(30, 42, 68,0.05)" strokeDasharray="4 4" />
+                    <line x1={padding} y1={chartHeight - padding} x2={chartWidth - padding} y2={chartHeight - padding} stroke="rgba(30, 42, 68,0.1)" />
 
                     {/* Progressive Precision Line */}
                     {precisionPoints && (
                       <polyline
                         fill="none"
-                        stroke="#3b82f6"
+                        stroke="#2F5FA3"
                         strokeWidth="3"
                         points={precisionPoints}
                         style={{ transition: 'all 0.3s ease-out' }}
@@ -317,22 +317,22 @@ const Metrics = () => {
                             cx={x}
                             cy={y}
                             r={isSelected ? "7" : "4"}
-                            fill={isSelected ? "#10b981" : "#3b82f6"}
-                            stroke="#0f172a"
+                            fill={isSelected ? "#117A55" : "#2F5FA3"}
+                            stroke="#FFFFFF"
                             strokeWidth="2"
                           />
                         </g>
                       );
                     })}
                   </svg>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10px', color: '#64748b', marginTop: '4px', padding: '0 4px' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10px', color: '#5D6882', marginTop: '4px', padding: '0 4px' }}>
                     <span>Round 0 (91.2%)</span>
                     <span>Round 5 (97.4%)</span>
                     <span>Round 10 (100.0%)</span>
                   </div>
                 </div>
 
-                <div style={{ marginTop: '16px', background: 'rgba(59, 130, 246, 0.08)', borderRadius: '8px', padding: '12px', borderLeft: '3px solid #3b82f6', fontSize: '12.5px', color: '#cbd5e1' }}>
+                <div style={{ marginTop: '16px', background: 'rgba(141, 185, 240, 0.08)', borderRadius: '8px', padding: '12px', borderLeft: '3px solid #2F5FA3', fontSize: '12.5px', color: '#46536E' }}>
                   💡 <b>Key Finding:</b> As edge clients continuously exchange encrypted weight parameters over rounds, false positive rates drop to zero while maintaining high mAP accuracy.
                 </div>
               </div>
@@ -381,10 +381,10 @@ const Metrics = () => {
                       style={{
                         flex: '0 0 calc(25% - 15px)',
                         minWidth: '260px',
-                        background: 'rgba(15, 23, 42, 0.65)',
+                        background: 'rgba(255, 255, 255, 0.65)',
                         backdropFilter: 'blur(12px)',
-                        border: isActive ? '1px solid rgba(59, 130, 246, 0.5)' : '1px solid rgba(255, 255, 255, 0.08)',
-                        boxShadow: isActive ? '0 0 20px rgba(59, 130, 246, 0.15)' : 'none',
+                        border: isActive ? '1px solid rgba(141, 185, 240, 0.5)' : '1px solid rgba(30, 42, 68, 0.08)',
+                        boxShadow: isActive ? '0 0 20px rgba(141, 185, 240, 0.15)' : 'none',
                         borderRadius: '16px',
                         padding: '24px',
                         display: 'flex',
@@ -401,13 +401,13 @@ const Metrics = () => {
                         <div style={{ background: `${item.color}20`, padding: '10px', borderRadius: '12px', color: item.color }}>
                           <IconComp size={22} />
                         </div>
-                        <ArrowUpRight size={18} color={isActive ? '#3b82f6' : '#64748b'} style={{ transition: 'color 0.3s' }} />
+                        <ArrowUpRight size={18} color={isActive ? '#2F5FA3' : '#5D6882'} style={{ transition: 'color 0.3s' }} />
                       </div>
 
                       <div>
-                        <div style={{ fontSize: '13px', color: isActive ? '#93c5fd' : '#94a3b8', marginBottom: '4px', fontWeight: 500, transition: 'color 0.3s' }}>{item.metric}</div>
-                        <div style={{ fontSize: '26px', fontWeight: 700, color: '#f8fafc', marginBottom: '8px', letterSpacing: '-0.5px' }}>{item.value}</div>
-                        <p style={{ fontSize: '12px', color: isActive ? '#94a3b8' : '#64748b', lineHeight: '1.5', margin: 0, transition: 'color 0.3s' }}>{item.desc}</p>
+                        <div style={{ fontSize: '13px', color: isActive ? '#2F5FA3' : '#55627E', marginBottom: '4px', fontWeight: 500, transition: 'color 0.3s' }}>{item.metric}</div>
+                        <div style={{ fontSize: '26px', fontWeight: 700, color: '#1E2A44', marginBottom: '8px', letterSpacing: '-0.5px' }}>{item.value}</div>
+                        <p style={{ fontSize: '12px', color: isActive ? '#55627E' : '#5D6882', lineHeight: '1.5', margin: 0, transition: 'color 0.3s' }}>{item.desc}</p>
                       </div>
                     </div>
                   );
@@ -426,19 +426,19 @@ const Metrics = () => {
                   width: '40px',
                   height: '40px',
                   borderRadius: '50%',
-                  background: 'rgba(15, 23, 42, 0.85)',
+                  background: 'rgba(255, 255, 255, 0.85)',
                   backdropFilter: 'blur(10px)',
-                  border: '1px solid rgba(255, 255, 255, 0.1)',
-                  color: '#f8fafc',
+                  border: '1px solid rgba(30, 42, 68, 0.1)',
+                  color: '#1E2A44',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   cursor: 'pointer',
-                  boxShadow: '0 4px 12px rgba(0, 0, 0, 0.4)',
+                  boxShadow: '0 4px 12px rgba(30, 42, 68, 0.4)',
                   transition: 'all 0.2s ease',
                 }}
-                onMouseOver={(e) => { e.currentTarget.style.transform = 'scale(1.1)'; e.currentTarget.style.borderColor = '#3b82f6'; }}
-                onMouseOut={(e) => { e.currentTarget.style.transform = 'scale(1)'; e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)'; }}
+                onMouseOver={(e) => { e.currentTarget.style.transform = 'scale(1.1)'; e.currentTarget.style.borderColor = '#2F5FA3'; }}
+                onMouseOut={(e) => { e.currentTarget.style.transform = 'scale(1)'; e.currentTarget.style.borderColor = 'rgba(30, 42, 68, 0.1)'; }}
               >
                 <ChevronLeft size={20} />
               </button>
@@ -453,19 +453,19 @@ const Metrics = () => {
                   width: '40px',
                   height: '40px',
                   borderRadius: '50%',
-                  background: 'rgba(15, 23, 42, 0.85)',
+                  background: 'rgba(255, 255, 255, 0.85)',
                   backdropFilter: 'blur(10px)',
-                  border: '1px solid rgba(255, 255, 255, 0.1)',
-                  color: '#f8fafc',
+                  border: '1px solid rgba(30, 42, 68, 0.1)',
+                  color: '#1E2A44',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   cursor: 'pointer',
-                  boxShadow: '0 4px 12px rgba(0, 0, 0, 0.4)',
+                  boxShadow: '0 4px 12px rgba(30, 42, 68, 0.4)',
                   transition: 'all 0.2s ease',
                 }}
-                onMouseOver={(e) => { e.currentTarget.style.transform = 'scale(1.1)'; e.currentTarget.style.borderColor = '#3b82f6'; }}
-                onMouseOut={(e) => { e.currentTarget.style.transform = 'scale(1)'; e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)'; }}
+                onMouseOver={(e) => { e.currentTarget.style.transform = 'scale(1.1)'; e.currentTarget.style.borderColor = '#2F5FA3'; }}
+                onMouseOut={(e) => { e.currentTarget.style.transform = 'scale(1)'; e.currentTarget.style.borderColor = 'rgba(30, 42, 68, 0.1)'; }}
               >
                 <ChevronRight size={20} />
               </button>
@@ -481,7 +481,7 @@ const Metrics = () => {
                       width: telemetryIndex === idx ? '24px' : '8px',
                       height: '8px',
                       borderRadius: '4px',
-                      background: telemetryIndex === idx ? '#3b82f6' : 'rgba(255, 255, 255, 0.2)',
+                      background: telemetryIndex === idx ? '#2F5FA3' : 'rgba(30, 42, 68, 0.2)',
                       border: 'none',
                       cursor: 'pointer',
                       transition: 'all 0.3s ease'
@@ -497,4 +497,4 @@ const Metrics = () => {
   );
 };
 
-export default Metrics;
+export default Metrics;

@@ -147,7 +147,7 @@ function App() {
               transition={{ duration: 0.3, ease: 'easeInOut' }}
               style={{ width: '100%' }}
             >
-              <Suspense fallback={<div style={{ minHeight: '100vh', backgroundColor: '#07111f' }} />}>
+              <Suspense fallback={<div style={{ minHeight: '100vh', backgroundColor: '#E9E8F8' }} />}>
                 <PitchDeck />
               </Suspense>
             </motion.div>

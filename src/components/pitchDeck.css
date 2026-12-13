@@ -1,22 +1,22 @@
 .pitch-deck-shell {
-  --pitch-bg: #07111f;
-  --pitch-surface: rgba(11, 21, 37, 0.84);
-  --pitch-surface-strong: #0d1b2f;
-  --pitch-border: rgba(148, 163, 184, 0.16);
-  --pitch-text: #e2e8f0;
-  --pitch-muted: #94a3b8;
-  --pitch-blue: #60a5fa;
-  --pitch-cyan: #22d3ee;
-  --pitch-green: #22c55e;
-  --pitch-shadow: 0 24px 80px rgba(3, 8, 18, 0.45);
+  --pitch-bg: #E9E8F8;
+  --pitch-surface: rgba(255, 255, 255, 0.84);
+  --pitch-surface-strong: #FFFFFF;
+  --pitch-border: rgba(141, 185, 240, 0.16);
+  --pitch-text: #33415E;
+  --pitch-muted: #55627E;
+  --pitch-blue: #5B8BD4;
+  --pitch-cyan: #E08A63;
+  --pitch-green: #1FA97A;
+  --pitch-shadow: 0 24px 80px rgba(30, 42, 68, 0.45);
   position: relative;
   overflow: hidden;
   overflow-x: hidden;
   max-width: 100vw;
   background:
-    radial-gradient(circle at top left, rgba(34, 211, 238, 0.16), transparent 32%),
-    radial-gradient(circle at 85% 12%, rgba(96, 165, 250, 0.22), transparent 26%),
-    linear-gradient(180deg, #07111f 0%, #081522 42%, #09131f 100%);
+    radial-gradient(circle at top left, rgba(245, 182, 158, 0.16), transparent 32%),
+    radial-gradient(circle at 85% 12%, rgba(141, 185, 240, 0.22), transparent 26%),
+    linear-gradient(180deg, #E9E8F8 0%, #DFDFF5 42%, #E9E8F8 100%);
   color: var(--pitch-text);
 }
 
@@ -27,7 +27,7 @@
   width: 100%;
   height: 3px;
   transform-origin: 0 50%;
-  background: linear-gradient(90deg, #22d3ee, #60a5fa, #22c55e);
+  background: linear-gradient(90deg, #E08A63, #5B8BD4, #1FA97A);
   z-index: 1200;
 }
 
@@ -43,7 +43,7 @@
   left: -8%;
   width: 18rem;
   height: 18rem;
-  background: rgba(34, 211, 238, 0.16);
+  background: rgba(245, 182, 158, 0.16);
 }
 
 .pitch-ambient-two {
@@ -51,7 +51,7 @@
   right: -6%;
   width: 22rem;
   height: 22rem;
-  background: rgba(96, 165, 250, 0.15);
+  background: rgba(141, 185, 240, 0.15);
 }
 
 .pitch-hero {
@@ -77,9 +77,9 @@
   align-items: center;
   padding: 0.4rem 0.85rem;
   border-radius: 999px;
-  border: 1px solid rgba(96, 165, 250, 0.22);
-  background: rgba(11, 21, 37, 0.72);
-  color: #dbeafe;
+  border: 1px solid rgba(141, 185, 240, 0.22);
+  background: rgba(255, 255, 255, 0.72);
+  color: #2F5FA3;
   font-family: var(--font-heading);
   font-size: 0.72rem;
   font-weight: 700;
@@ -88,8 +88,8 @@
 }
 
 .pitch-badge.success {
-  border-color: rgba(34, 197, 94, 0.22);
-  color: #bbf7d0;
+  border-color: rgba(31, 169, 122, 0.22);
+  color: #117A55;
 }
 
 .pitch-hero-title {
@@ -118,7 +118,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.7rem;
-  color: #dbeafe;
+  color: #2F5FA3;
   font-size: 0.98rem;
 }
 
@@ -138,13 +138,13 @@
   gap: 0.5rem;
   padding: 0.95rem 1.35rem;
   border-radius: 999px;
-  border: 1px solid rgba(96, 165, 250, 0.2);
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.92), rgba(34, 211, 238, 0.86));
-  color: #eff6ff;
+  border: 1px solid rgba(141, 185, 240, 0.2);
+  background: linear-gradient(135deg, rgba(141, 185, 240, 0.92), rgba(245, 182, 158, 0.86));
+  color: #FFFFFF;
   font-family: var(--font-heading);
   font-size: 0.95rem;
   font-weight: 700;
-  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.28);
+  box-shadow: 0 18px 45px rgba(141, 185, 240, 0.28);
 }
 
 .pitch-button:hover {
@@ -152,7 +152,7 @@
 }
 
 .pitch-button.secondary {
-  background: rgba(9, 17, 31, 0.56);
+  background: rgba(255, 255, 255, 0.56);
   color: var(--pitch-text);
   box-shadow: none;
 }
@@ -160,12 +160,12 @@
 .pitch-scene-frame {
   position: relative;
   min-height: 33rem;
-  border: 1px solid rgba(96, 165, 250, 0.18);
+  border: 1px solid rgba(141, 185, 240, 0.18);
   border-radius: 2rem;
   overflow: hidden;
   background:
-    radial-gradient(circle at top, rgba(96, 165, 250, 0.14), transparent 38%),
-    rgba(6, 14, 26, 0.88);
+    radial-gradient(circle at top, rgba(141, 185, 240, 0.14), transparent 38%),
+    rgba(30, 42, 68, 0.88);
   box-shadow: var(--pitch-shadow);
 }
 
@@ -190,7 +190,7 @@
   padding: 1.2rem 1.25rem;
   border: 1px solid var(--pitch-border);
   border-radius: 1.25rem;
-  background: rgba(9, 17, 31, 0.7);
+  background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(10px);
 }
 
@@ -198,7 +198,7 @@
   font-family: var(--font-heading);
   font-size: 1.65rem;
   font-weight: 800;
-  color: #f8fafc;
+  color: #1E2A44;
 }
 
 .pitch-stat-label {
@@ -217,10 +217,10 @@
 
 .pitch-chapter-pill {
   padding: 0.55rem 0.95rem;
-  border: 1px solid rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(141, 185, 240, 0.14);
   border-radius: 999px;
-  background: rgba(8, 15, 28, 0.5);
-  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.5);
+  color: #46536E;
   font-size: 0.84rem;
 }
 
@@ -244,14 +244,14 @@
   padding: 1.1rem;
   border: 1px solid var(--pitch-border);
   border-radius: 1.35rem;
-  background: rgba(8, 15, 28, 0.68);
+  background: rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(16px);
 }
 
 .pitch-sidebar-label {
   display: inline-block;
   margin-bottom: 0.9rem;
-  color: #bfdbfe;
+  color: #C7DCF8;
   font-family: var(--font-heading);
   font-size: 0.72rem;
   font-weight: 700;
@@ -271,8 +271,8 @@
   align-items: center;
   padding: 0.7rem 0.8rem;
   border-radius: 0.95rem;
-  color: #e2e8f0;
-  background: rgba(255, 255, 255, 0.02);
+  color: #33415E;
+  background: rgba(30, 42, 68, 0.02);
 }
 
 .pitch-sidebar-link span {
@@ -293,10 +293,10 @@
 
 .pitch-section {
   padding: 1.8rem;
-  border: 1px solid rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(141, 185, 240, 0.12);
   border-radius: 1.9rem;
   background:
-    linear-gradient(180deg, rgba(11, 21, 37, 0.88), rgba(8, 15, 28, 0.88)),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
     var(--pitch-surface);
   box-shadow: var(--pitch-shadow);
 }
@@ -309,7 +309,7 @@
 .pitch-section-eyebrow {
   display: inline-flex;
   margin-bottom: 0.65rem;
-  color: #7dd3fc;
+  color: #8DB9F0;
   font-family: var(--font-heading);
   font-size: 0.74rem;
   font-weight: 700;
@@ -353,22 +353,22 @@
 
 .pitch-card {
   padding: 1.35rem;
-  border: 1px solid rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(141, 185, 240, 0.14);
   border-radius: 1.45rem;
-  background: linear-gradient(180deg, rgba(15, 27, 46, 0.92), rgba(10, 18, 31, 0.94));
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  background: linear-gradient(180deg, rgba(244, 243, 252, 0.92), rgba(255, 255, 255, 0.94));
+  box-shadow: inset 0 1px 0 rgba(30, 42, 68, 0.04);
 }
 
 .pitch-card.emphasis {
   background:
-    radial-gradient(circle at top right, rgba(96, 165, 250, 0.16), transparent 40%),
-    linear-gradient(180deg, rgba(10, 26, 52, 0.96), rgba(10, 18, 31, 0.96));
+    radial-gradient(circle at top right, rgba(141, 185, 240, 0.16), transparent 40%),
+    linear-gradient(180deg, rgba(220, 233, 251, 0.96), rgba(255, 255, 255, 0.96));
 }
 
 .pitch-card.dark {
   background:
-    radial-gradient(circle at top, rgba(34, 211, 238, 0.14), transparent 40%),
-    linear-gradient(180deg, rgba(7, 14, 24, 1), rgba(5, 10, 17, 1));
+    radial-gradient(circle at top, rgba(245, 182, 158, 0.14), transparent 40%),
+    linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(244, 243, 252, 1));
 }
 
 .pitch-card-topline {
@@ -385,12 +385,12 @@
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 0.8rem;
-  background: rgba(96, 165, 250, 0.12);
-  color: #7dd3fc;
+  background: rgba(141, 185, 240, 0.12);
+  color: #8DB9F0;
 }
 
 .pitch-card-eyebrow {
-  color: #a5f3fc;
+  color: #FAD9C9;
   font-family: var(--font-heading);
   font-size: 0.72rem;
   font-weight: 700;
@@ -408,11 +408,11 @@
 .pitch-card li,
 .pitch-table td,
 .pitch-table th {
-  color: #d7e0eb;
+  color: #46536E;
 }
 
 .pitch-card p {
-  color: #c9d5e4;
+  color: #55627E;
   font-size: 0.95rem;
   line-height: 1.72;
 }
@@ -426,10 +426,10 @@
 
 .pitch-tag {
   padding: 0.55rem 0.9rem;
-  border: 1px solid rgba(125, 211, 252, 0.16);
+  border: 1px solid rgba(141, 185, 240, 0.16);
   border-radius: 999px;
-  background: rgba(8, 15, 28, 0.46);
-  color: #bae6fd;
+  background: rgba(255, 255, 255, 0.46);
+  color: #2F5FA3;
   font-size: 0.82rem;
   font-weight: 600;
 }
@@ -439,8 +439,8 @@
   margin-bottom: 0.9rem;
   padding: 0.36rem 0.78rem;
   border-radius: 999px;
-  background: rgba(34, 197, 94, 0.12);
-  color: #bbf7d0;
+  background: rgba(31, 169, 122, 0.12);
+  color: #117A55;
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -465,7 +465,7 @@
   align-self: center;
   width: 3.5rem;
   height: 1px;
-  background: linear-gradient(90deg, rgba(96, 165, 250, 0.15), rgba(34, 211, 238, 0.8));
+  background: linear-gradient(90deg, rgba(141, 185, 240, 0.15), rgba(245, 182, 158, 0.8));
   position: relative;
 }
 
@@ -476,8 +476,8 @@
   right: -0.02rem;
   width: 0.5rem;
   height: 0.5rem;
-  border-top: 1px solid rgba(34, 211, 238, 0.8);
-  border-right: 1px solid rgba(34, 211, 238, 0.8);
+  border-top: 1px solid rgba(245, 182, 158, 0.8);
+  border-right: 1px solid rgba(245, 182, 158, 0.8);
   transform: rotate(45deg);
 }
 
@@ -488,7 +488,7 @@
 }
 
 .pitch-list li {
-  color: #d1d9e6;
+  color: #55627E;
   line-height: 1.65;
 }
 
@@ -515,12 +515,12 @@
   width: 100%;
   max-width: 3.25rem;
   border-radius: 1rem 1rem 0.45rem 0.45rem;
-  background: linear-gradient(180deg, rgba(96, 165, 250, 0.38), rgba(37, 99, 235, 0.88));
+  background: linear-gradient(180deg, rgba(141, 185, 240, 0.38), rgba(141, 185, 240, 0.88));
 }
 
 .pitch-bar.active {
-  background: linear-gradient(180deg, rgba(34, 211, 238, 0.9), rgba(34, 197, 94, 0.86));
-  box-shadow: 0 14px 30px rgba(34, 211, 238, 0.18);
+  background: linear-gradient(180deg, rgba(245, 182, 158, 0.9), rgba(31, 169, 122, 0.86));
+  box-shadow: 0 14px 30px rgba(245, 182, 158, 0.18);
 }
 
 .pitch-bar span {
@@ -528,14 +528,14 @@
   top: -1.45rem;
   left: 50%;
   transform: translateX(-50%);
-  color: #f8fafc;
+  color: #1E2A44;
   font-size: 0.74rem;
   font-weight: 700;
   white-space: nowrap;
 }
 
 .pitch-bar-column strong {
-  color: #94a3b8;
+  color: #55627E;
   font-size: 0.82rem;
 }
 
@@ -546,8 +546,8 @@
 
 .pitch-table th {
   padding: 0 0 0.85rem;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
-  color: #94a3b8;
+  border-bottom: 1px solid rgba(141, 185, 240, 0.14);
+  color: #55627E;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -557,7 +557,7 @@
 
 .pitch-table td {
   padding: 0.9rem 0;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  border-bottom: 1px solid rgba(141, 185, 240, 0.08);
   font-size: 0.92rem;
   line-height: 1.55;
 }
@@ -571,11 +571,11 @@
 }
 
 .pitch-stat-inline.negative {
-  color: #fda4af;
+  color: #C93B3B;
 }
 
 .pitch-stat-inline.positive {
-  color: #86efac;
+  color: #35B586;
 }
 
 .pitch-roadmap {
@@ -598,7 +598,7 @@
   width: 4rem;
   height: 4rem;
   border-radius: 1.2rem;
-  background: linear-gradient(135deg, rgba(34, 211, 238, 0.9), rgba(37, 99, 235, 0.9));
+  background: linear-gradient(135deg, rgba(245, 182, 158, 0.9), rgba(141, 185, 240, 0.9));
   color: #03111f;
   font-family: var(--font-heading);
   font-size: 1.2rem;
@@ -606,7 +606,7 @@
 }
 
 .pitch-avatar.neutral {
-  background: linear-gradient(135deg, #cbd5e1, #64748b);
+  background: linear-gradient(135deg, #46536E, #5D6882);
 }
 
 .pitch-closing-quote {
@@ -615,7 +615,7 @@
 }
 
 .pitch-closing-quote strong {
-  color: #f8fafc;
+  color: #1E2A44;
   font-size: 1.15rem;
 }
 
@@ -623,7 +623,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #7dd3fc;
+  color: #2F5FA3;
   font-weight: 700;
 }
 
@@ -637,8 +637,8 @@
   border-radius: 1.8rem;
   overflow: hidden;
   background:
-    radial-gradient(circle at top center, rgba(96, 165, 250, 0.18), transparent 34%),
-    linear-gradient(180deg, rgba(7, 15, 27, 0.98), rgba(7, 13, 24, 0.96));
+    radial-gradient(circle at top center, rgba(141, 185, 240, 0.18), transparent 34%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.96));
 }
 
 .fed-arch--hero {
@@ -648,7 +648,7 @@
 
 .fed-arch--section {
   min-height: 31rem;
-  border: 1px solid rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(141, 185, 240, 0.12);
 }
 
 .fed-arch__bg,
@@ -664,7 +664,7 @@
   width: 18rem;
   height: 18rem;
   border-radius: 999px;
-  background: rgba(34, 211, 238, 0.1);
+  background: rgba(245, 182, 158, 0.1);
   filter: blur(60px);
 }
 
@@ -674,16 +674,16 @@
   width: 16rem;
   height: 16rem;
   border-radius: 999px;
-  background: rgba(34, 197, 94, 0.08);
+  background: rgba(31, 169, 122, 0.08);
   filter: blur(70px);
 }
 
 .fed-arch__grid {
   background-image:
-    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(141, 185, 240, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(141, 185, 240, 0.06) 1px, transparent 1px);
   background-size: 2.9rem 2.9rem;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent 88%);
+  mask-image: linear-gradient(180deg, rgba(30, 42, 68, 0.7), transparent 88%);
 }
 
 .fed-arch__headline,
@@ -704,9 +704,9 @@
 .fed-arch__headline span {
   padding: 0.5rem 0.95rem;
   border-radius: 999px;
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  background: rgba(6, 14, 26, 0.7);
-  color: #38bdf8;
+  border: 1px solid rgba(141, 185, 240, 0.28);
+  background: rgba(255, 255, 255, 0.75);
+  color: #2F5FA3;
   font-family: var(--font-heading);
   font-size: 0.82rem;
   font-weight: 800;
@@ -723,22 +723,22 @@
 .fed-arch__edgebox,
 .fed-arch__server,
 .fed-arch__rail-card {
-  border: 1px solid rgba(56, 189, 248, 0.22);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(141, 185, 240, 0.22);
+  box-shadow: inset 0 1px 0 rgba(30, 42, 68, 0.05);
   backdrop-filter: blur(12px);
 }
 
 .fed-arch__edgebox {
   padding: 0.9rem;
   border-radius: 1.25rem;
-  background: rgba(14, 27, 45, 0.8);
+  background: rgba(244, 243, 252, 0.8);
 }
 
 .fed-arch__box-top {
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  color: #dbeafe;
+  color: #2F5FA3;
 }
 
 .fed-arch__box-top strong {
@@ -749,7 +749,7 @@
 .fed-arch__server-sub {
   display: inline-block;
   margin-top: 0.2rem;
-  color: #93c5fd;
+  color: #5B8BD4;
   font-size: 0.85rem;
   font-weight: 700;
 }
@@ -761,10 +761,10 @@
 .fed-arch__feed-frame {
   position: relative;
   min-height: 5.2rem;
-  border: 1px solid rgba(96, 165, 250, 0.18);
+  border: 1px solid rgba(141, 185, 240, 0.18);
   border-radius: 0.95rem;
   background:
-    linear-gradient(180deg, rgba(4, 8, 16, 0.98), rgba(8, 15, 28, 0.92));
+    linear-gradient(180deg, rgba(244, 243, 252, 0.98), rgba(255, 255, 255, 0.92));
   overflow: hidden;
 }
 
@@ -773,15 +773,15 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.9), transparent);
-  box-shadow: 0 0 14px rgba(34, 211, 238, 0.42);
+  background: linear-gradient(90deg, transparent, rgba(245, 182, 158, 0.9), transparent);
+  box-shadow: 0 0 14px rgba(245, 182, 158, 0.42);
 }
 
 .fed-arch__bbox {
   position: absolute;
-  border: 1.4px solid rgba(34, 211, 238, 0.9);
+  border: 1.4px solid rgba(245, 182, 158, 0.9);
   border-radius: 0.5rem;
-  background: rgba(34, 211, 238, 0.08);
+  background: rgba(245, 182, 158, 0.08);
 }
 
 .fed-arch__bbox--one {
@@ -796,14 +796,14 @@
   bottom: 16%;
   width: 22%;
   height: 34%;
-  border-color: rgba(34, 197, 94, 0.9);
-  background: rgba(34, 197, 94, 0.08);
+  border-color: rgba(31, 169, 122, 0.9);
+  background: rgba(31, 169, 122, 0.08);
 }
 
 .fed-arch__feed span {
   display: block;
   margin-top: 0.55rem;
-  color: #94a3b8;
+  color: #55627E;
   font-size: 0.77rem;
   line-height: 1.45;
 }
@@ -823,7 +823,7 @@
 }
 
 .fed-arch__weights-col span {
-  color: #38bdf8;
+  color: #5B8BD4;
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -833,12 +833,12 @@
   width: 4px;
   height: 3.2rem;
   border-radius: 999px;
-  background: linear-gradient(180deg, rgba(56, 189, 248, 0.22), rgba(56, 189, 248, 0.95));
+  background: linear-gradient(180deg, rgba(141, 185, 240, 0.22), rgba(141, 185, 240, 0.95));
   overflow: hidden;
 }
 
 .fed-arch__beam--green {
-  background: linear-gradient(180deg, rgba(34, 197, 94, 0.95), rgba(34, 197, 94, 0.22));
+  background: linear-gradient(180deg, rgba(31, 169, 122, 0.95), rgba(31, 169, 122, 0.22));
 }
 
 .fed-arch__packet {
@@ -847,14 +847,14 @@
   width: 0.7rem;
   height: 0.7rem;
   border-radius: 999px;
-  background: #7dd3fc;
-  box-shadow: 0 0 16px rgba(125, 211, 252, 0.55);
+  background: #8DB9F0;
+  box-shadow: 0 0 16px rgba(141, 185, 240, 0.55);
   transform: translate(-50%, -50%);
 }
 
 .fed-arch__packet--green {
-  background: #4ade80;
-  box-shadow: 0 0 16px rgba(74, 222, 128, 0.5);
+  background: #35B586;
+  box-shadow: 0 0 16px rgba(53, 181, 134, 0.5);
 }
 
 .fed-arch__privacy-callout {
@@ -863,10 +863,10 @@
   align-self: center;
   gap: 0.55rem;
   padding: 0.75rem 1rem;
-  border: 1px solid rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(214, 69, 69, 0.2);
   border-radius: 999px;
-  background: rgba(69, 10, 10, 0.2);
-  color: #f87171;
+  background: rgba(253, 240, 240, 0.2);
+  color: #C93B3B;
   font-family: var(--font-heading);
   font-size: 0.92rem;
   font-weight: 800;
@@ -877,9 +877,9 @@
   align-self: center;
   width: min(100%, 30rem);
   padding: 1rem 1.15rem;
-  border-color: rgba(245, 158, 11, 0.44);
+  border-color: rgba(245, 182, 158, 0.44);
   border-radius: 1.4rem;
-  background: linear-gradient(180deg, rgba(40, 28, 9, 0.72), rgba(16, 21, 29, 0.95));
+  background: linear-gradient(180deg, rgba(253, 240, 231, 0.72), rgba(244, 243, 252, 0.95));
 }
 
 .fed-arch__server-tags {
@@ -895,8 +895,8 @@
   gap: 0.35rem;
   padding: 0.45rem 0.65rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
-  color: #e2e8f0;
+  background: rgba(30, 42, 68, 0.04);
+  color: #33415E;
   font-size: 0.76rem;
   font-weight: 700;
 }
@@ -909,7 +909,7 @@
 }
 
 .fed-arch__broadcast span {
-  color: #4ade80;
+  color: #35B586;
   font-size: 0.84rem;
   font-weight: 800;
   text-align: center;
@@ -924,7 +924,7 @@
 .fed-arch__rail-card {
   padding: 0.85rem 0.95rem;
   border-radius: 1.1rem;
-  background: rgba(9, 17, 31, 0.66);
+  background: rgba(255, 255, 255, 0.66);
 }
 
 .fed-arch__rail-top {
@@ -932,11 +932,11 @@
   align-items: center;
   gap: 0.45rem;
   margin-bottom: 0.45rem;
-  color: #dbeafe;
+  color: #2F5FA3;
 }
 
 .fed-arch__rail-card p {
-  color: #94a3b8;
+  color: #55627E;
   font-size: 0.8rem;
   line-height: 1.55;
 }
@@ -999,7 +999,7 @@
     width: 1px;
     height: 2rem;
     justify-self: center;
-    background: linear-gradient(180deg, rgba(96, 165, 250, 0.15), rgba(34, 211, 238, 0.8));
+    background: linear-gradient(180deg, rgba(141, 185, 240, 0.15), rgba(245, 182, 158, 0.8));
   }
 
   .pitch-flow-connector::after {
@@ -1065,3 +1065,11 @@
     align-items: flex-start;
   }
 }
+
+/* --- Powder Blue / Lavender / Peach theme refinements --- */
+.pitch-deck-shell { --pitch-text: #1E2A44; --pitch-shadow: 0 24px 60px rgba(30, 42, 68, 0.16); }
+.pitch-progress-bar { background: linear-gradient(90deg, #8DB9F0, #F5B69E, #2F5FA3); }
+.pitch-button { background: linear-gradient(135deg, #2F5FA3, #B85C36); color: #FFFFFF; box-shadow: 0 14px 34px rgba(47, 95, 163, 0.28); }
+.pitch-button.secondary { background: rgba(255, 255, 255, 0.75); color: #1E2A44; }
+.pitch-avatar.neutral { color: #FFFFFF; }
+.pitch-scene-frame { border-color: rgba(141, 185, 240, 0.45); }

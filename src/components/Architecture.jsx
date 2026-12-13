@@ -65,11 +65,11 @@ const Architecture = () => {
 
           .v-dot { position: absolute; width: 8px; height: 8px; border-radius: 50%; transform: translate(-50%, -50%); }
           
-          .dot-left-uploading { animation: moveLeftUp 1.5s infinite linear; background-color: #3b82f6; box-shadow: 0 0 10px #3b82f6; }
-          .dot-left-broadcasting { animation: moveLeftDown 1.5s infinite linear; background-color: #10b981; box-shadow: 0 0 10px #10b981; }
+          .dot-left-uploading { animation: moveLeftUp 1.5s infinite linear; background-color: #2F5FA3; box-shadow: 0 0 10px #2F5FA3; }
+          .dot-left-broadcasting { animation: moveLeftDown 1.5s infinite linear; background-color: #117A55; box-shadow: 0 0 10px #117A55; }
           
-          .dot-right-uploading { animation: moveRightUp 1.5s infinite linear; background-color: #3b82f6; box-shadow: 0 0 10px #3b82f6; }
-          .dot-right-broadcasting { animation: moveRightDown 1.5s infinite linear; background-color: #10b981; box-shadow: 0 0 10px #10b981; }
+          .dot-right-uploading { animation: moveRightUp 1.5s infinite linear; background-color: #2F5FA3; box-shadow: 0 0 10px #2F5FA3; }
+          .dot-right-broadcasting { animation: moveRightDown 1.5s infinite linear; background-color: #117A55; box-shadow: 0 0 10px #117A55; }
         `}
       </style>
 
@@ -129,17 +129,17 @@ const Architecture = () => {
                     </div>
                     
                     <svg className="conn-svg" viewBox="0 0 300 80" preserveAspectRatio="none">
-                      <path d="M 50,10 L 150,70" fill="none" stroke="#1e293b" strokeWidth="2" />
-                      <path d="M 150,10 L 150,70" fill="none" stroke="#1e293b" strokeWidth="2" />
-                      <path d="M 250,10 L 150,70" fill="none" stroke="#1e293b" strokeWidth="2" />
+                      <path d="M 50,10 L 150,70" fill="none" stroke="#C9D4EC" strokeWidth="2" />
+                      <path d="M 150,10 L 150,70" fill="none" stroke="#C9D4EC" strokeWidth="2" />
+                      <path d="M 250,10 L 150,70" fill="none" stroke="#C9D4EC" strokeWidth="2" />
                       
-                      <circle r="3.5" fill="#06b6d4" filter="drop-shadow(0 0 3px #06b6d4)">
+                      <circle r="3.5" fill="#B85C36" filter="drop-shadow(0 0 3px #B85C36)">
                         <animateMotion dur="2.2s" repeatCount="indefinite" path="M 50,10 L 150,70" />
                       </circle>
-                      <circle r="3.5" fill="#06b6d4" filter="drop-shadow(0 0 3px #06b6d4)">
+                      <circle r="3.5" fill="#B85C36" filter="drop-shadow(0 0 3px #B85C36)">
                         <animateMotion dur="2.2s" begin="0.7s" repeatCount="indefinite" path="M 150,10 L 150,70" />
                       </circle>
-                      <circle r="3.5" fill="#06b6d4" filter="drop-shadow(0 0 3px #06b6d4)">
+                      <circle r="3.5" fill="#B85C36" filter="drop-shadow(0 0 3px #B85C36)">
                         <animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" path="M 250,10 L 150,70" />
                       </circle>
                     </svg>
@@ -178,8 +178,8 @@ const Architecture = () => {
                     </div>
                     
                     <svg className="conn-svg-vertical" viewBox="0 0 100 50" preserveAspectRatio="none">
-                      <path d="M 50,0 L 50,50" fill="none" stroke="#1e293b" strokeWidth="2" />
-                      <circle r="4" fill="#06b6d4" filter="drop-shadow(0 0 3px #06b6d4)">
+                      <path d="M 50,0 L 50,50" fill="none" stroke="#C9D4EC" strokeWidth="2" />
+                      <circle r="4" fill="#B85C36" filter="drop-shadow(0 0 3px #B85C36)">
                         <animateMotion dur="1.5s" repeatCount="indefinite" path="M 50,0 L 50,50" />
                       </circle>
                     </svg>
@@ -238,25 +238,25 @@ const Architecture = () => {
                   </ul>
                 </div>
                 <div className="arch-visual-col">
-                  <div className="network-diagram global-diagram" style={{ padding: '30px 20px', borderRadius: '12px', background: '#0B0F19' }}>
+                  <div className="network-diagram global-diagram" style={{ padding: '30px 20px', borderRadius: '12px', background: '#E9E8F8' }}>
                     
                     {/* Flower Coordinator Box with Dynamic Glow */}
                     <div style={{
                         padding: '12px 20px',
-                        border: `1px solid ${syncState === 'broadcasting' ? '#10b981' : '#f59e0b'}`,
-                        boxShadow: syncState === 'broadcasting' ? '0 0 20px rgba(16, 185, 129, 0.15)' : 'none',
+                        border: `1px solid ${syncState === 'broadcasting' ? '#117A55' : '#D97B52'}`,
+                        boxShadow: syncState === 'broadcasting' ? '0 0 20px rgba(21, 148, 103, 0.15)' : 'none',
                         borderRadius: '8px',
                         display: 'flex', alignItems: 'center', gap: '15px',
                         transition: 'all 0.5s ease',
-                        background: '#0f172a',
+                        background: '#FFFFFF',
                         zIndex: 2,
                         position: 'relative'
                     }}>
-                        <span style={{ fontWeight: 'bold', color: '#fff' }}>👑 Flower FL Coordinator</span>
+                        <span style={{ fontWeight: 'bold', color: '#1E2A44' }}>👑 Flower FL Coordinator</span>
                         <span style={{ 
                           fontSize: '12px', padding: '4px 10px', borderRadius: '20px', 
-                          background: 'rgba(255,255,255,0.05)', 
-                          color: syncState === 'broadcasting' ? '#10b981' : '#3b82f6',
+                          background: 'rgba(30, 42, 68,0.05)', 
+                          color: syncState === 'broadcasting' ? '#117A55' : '#2F5FA3',
                           transition: 'color 0.3s ease'
                         }}>
                           {syncState === 'uploading' ? 'Uploading weights (gRPC)...' : 'Broadcasting global model...'}
@@ -266,8 +266,8 @@ const Architecture = () => {
                     {/* V-Shape Connecting Lines and Animated Dots */}
                     <div style={{ display: 'flex', justifyContent: 'center', position: 'relative', width: '100%', height: '80px', marginTop: '-5px', zIndex: 1 }}>
                         <svg style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}>
-                          <line x1="50%" y1="0" x2="30%" y2="100%" stroke="#1e293b" strokeWidth="2" />
-                          <line x1="50%" y1="0" x2="70%" y2="100%" stroke="#1e293b" strokeWidth="2" />
+                          <line x1="50%" y1="0" x2="30%" y2="100%" stroke="#C9D4EC" strokeWidth="2" />
+                          <line x1="50%" y1="0" x2="70%" y2="100%" stroke="#C9D4EC" strokeWidth="2" />
                         </svg>
 
                         {/* Pure CSS Dynamic Dots based on syncState */}
@@ -277,8 +277,8 @@ const Architecture = () => {
 
                     {/* Edge Boxes */}
                     <div style={{ display: 'flex', width: '100%', justifyContent: 'space-around', padding: '0 20px', zIndex: 2, position: 'relative' }}>
-                        <div style={{ padding: '10px 20px', background: '#0f172a', borderRadius: '8px', border: '1px solid #1e293b', color: '#cbd5e1', fontSize: '14px' }}>🧠 Edge Box 01</div>
-                        <div style={{ padding: '10px 20px', background: '#0f172a', borderRadius: '8px', border: '1px solid #1e293b', color: '#cbd5e1', fontSize: '14px' }}>🧠 Edge Box N</div>
+                        <div style={{ padding: '10px 20px', background: '#FFFFFF', borderRadius: '8px', border: '1px solid #C9D4EC', color: '#46536E', fontSize: '14px' }}>🧠 Edge Box 01</div>
+                        <div style={{ padding: '10px 20px', background: '#FFFFFF', borderRadius: '8px', border: '1px solid #C9D4EC', color: '#46536E', fontSize: '14px' }}>🧠 Edge Box N</div>
                     </div>
 
                   </div>
